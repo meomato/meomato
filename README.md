@@ -1,30 +1,38 @@
 <div align="center">
 
-<h1>Polina Doronicheva</h1>
+<h2>Polina Doronicheva</h2>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2600&pause=900&color=444444&center=true&vCenter=true&width=720&lines=Data+Science+%26+Business+Analytics;Machine+Learning+%7C+Deep+Learning+%7C+Applied+AI;.+.+.+%3C3+.+.+.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=2600&pause=1100&color=888888&center=true&vCenter=true&width=520&height=32&lines=Data+Science+%26+Business+Analytics;Machine+Learning+%26+Deep+Learning;Language+Models+%26+AI+Agents;Speech+%26+Multimodal+Learning;curious+about+intelligence+%E2%99%A1)](https://github.com/meomato)
 
-[![Email](https://img.shields.io/badge/Email-padoronicheva%40edu.hse.ru-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:padoronicheva@edu.hse.ru)
-[![GitHub](https://img.shields.io/badge/GitHub-meomato-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/meomato)
-[![Open to Work](https://img.shields.io/badge/Open%20to-Internships%20%26%20ML%20Projects-777777?style=flat-square)](mailto:padoronicheva@edu.hse.ru)
+[![Email](https://img.shields.io/badge/Email-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:padoronicheva@edu.hse.ru)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-555555?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=y-7O71YAAAAJ&hl=en)
+[![Telegram](https://img.shields.io/badge/Telegram-555555?style=flat-square&logo=telegram&logoColor=white)](https://t.me/d_poiy)
+[![Open to Work](https://img.shields.io/badge/Open%20to-Research%20%26%20ML%20Internships-777777?style=flat-square)](mailto:padoronicheva@edu.hse.ru)
 
 </div>
 
 **about me**
 
-I am a fourth-year Data Science and Business Analytics student at the HSE University and University of London Double Degree Bachelor’s programme.
+I'm a fourth-year Data Science and Business Analytics student at
+**HSE University** and the **University of London**, with a background
+in mathematics, statistics, computer science and economics.
 
-My academic background combines mathematics, statistics, programming, economics, and modern machine learning. My main interests include deep learning, NLP, speech and audio processing, multimodal language models, recommender systems, and research-oriented machine learning.
+I'm interested in how intelligent systems learn, reason, make decisions
+and interact with their environment. My research interests include
+language models, AI agents, multimodal learning, speech processing
+and reinforcement learning.
 
-I have research and project experience with audio classification, speech and multimodal LLM evaluation, recommender systems, statistical modeling, signal processing, and business analytics. I enjoy reading recent research papers, understanding new architectures, reproducing experimental results, and exploring possible improvements.
+I enjoy reading research papers, exploring new architectures,
+reproducing experiments and understanding why models behave
+the way they do.
 
-Currently interested in internships and project work in Data Science, Machine Learning, NLP, Speech AI, Applied AI, Data Analytics, Risk Analytics, and research-oriented ML.
-
-**focus areas**
+**research interests**
 
 <div align="center">
 
-`Machine Learning` / `Deep Learning` / `Data Science` / `NLP` / `Speech & Audio ML` / `Multimodal LLMs` / `Recommender Systems` / `Statistical Modeling` / `Data Analytics` / `Research`
+`Deep Learning` · `NLP` · `LLM Agents` · `Multimodal AI`
+
+`Reinforcement Learning` · `Speech & Audio` · `Recommender Systems`
 
 </div>
 
@@ -37,48 +45,74 @@ Currently interested in internships and project work in Data Science, Machine Le
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 <br>
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-<br>
-![LightGBM](https://img.shields.io/badge/LightGBM-00A65A?style=flat-square)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
-<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+<br>
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
+<br>
+![LightGBM](https://img.shields.io/badge/LightGBM-00A65A?style=flat-square)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6F00?style=flat-square)
 <br>
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-555555?style=flat-square)
+![Slurm](https://img.shields.io/badge/Slurm-555555?style=flat-square)
 
 </div>
 
-**experience**
+**a little more about me**
 
-Research and applied machine learning experience with tabular, audio, speech, text, time-series, and business data.
+<details>
+<summary>research & publications</summary>
 
-Work with data collection, manual annotation, validation, cleaning, preprocessing, exploratory analysis, feature engineering, and dataset quality control.
+<br>
 
-Experience with classical machine learning, gradient boosting, neural networks, transfer learning, pretrained audio and language models, model benchmarking, cross-validation, hyperparameter tuning, and error analysis.
+[Can Speech LLMs Recognize When Audio Evidence Is Insufficient?](https://arxiv.org/abs/2611.29393)
 
-Comparison of models under consistent experimental conditions using task-specific metrics. Preparation of reproducible notebooks, experiment pipelines, technical documentation, reports, and presentations.
+Second author · Accepted for poster presentation at SSPP 2026.
 
-Experience working both independently and in research teams using Git, GitHub, Linux, Hydra, Jupyter, and computational infrastructure.
+Research on speech language models, insufficient audio evidence
+and the differences between human and synthetic speech evaluation.
 
-**academic foundation**
+[paper](https://arxiv.org/abs/2611.29393) · [code](https://github.com/ladnlav/slm-audio-evidence)
 
-<div align="center">
+</details>
 
-`Probability Theory` / `Mathematical Statistics` / `Linear Algebra` / `Calculus` / `Optimization` / `Econometrics` / `Algorithms and Data Structures` / `Databases` / `Time Series Analysis` / `Machine Learning` / `Deep Learning` / `Natural Language Processing`
+<details>
+<summary>teaching & academic background</summary>
 
-</div>
+<br>
 
-**github**
+Teaching Assistant at HSE University since 2024.
+
+- 2026–27 — Deep Learning
+- 2025–26 — Machine Learning, Algorithms and Data Structures, Discrete Mathematics
+- 2024–25 — Linear Algebra and Geometry, Algebra
+
+Teaching assistant at the HSE Data Analysis Summer School, 2026.
+
+</details>
+
+<details>
+<summary>beyond the curriculum</summary>
+
+<br>
+
+- Stanford CS329Z — Engineering AI Agents, independent study.
+- Yandex School of Data Analysis — Natural Language Processing, audited course.
+- SMILES 2026 — Summer School of Machine Learning, online track.
+- Beijing Institute of Technology — AI Winter Program grant recipient, January 2027.
+
+</details>
+
+<br>
 
 <div align="center">
 
@@ -88,16 +122,8 @@ Experience working both independently and in research teams using Git, GitHub, L
 
 ![Snake animation](https://raw.githubusercontent.com/meomato/meomato/output/github-contribution-grid-snake.svg)
 
-</div>
+<br>
 
-**strengths**
-
-I enjoy working with unfamiliar topics, reading research papers, understanding new model architectures, and turning theoretical ideas into reproducible experiments.
-
-My strengths include analytical thinking, attention to data quality, structured problem solving, fast learning, clear communication of results, and the ability to combine technical analysis with an understanding of business context.
-
-<div align="center">
-
-<sub>Open to internships, ML projects, and research-oriented opportunities.</sub>
+<sub>curious about intelligence ♡</sub>
 
 </div>
