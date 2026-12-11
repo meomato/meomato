@@ -125,10 +125,6 @@ Linux, Git, Hydra, Slurm, Jupyter
 
 <br>
 
-<sub>curious about intelligence ♡</sub>
-
-<br>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B3ABB5,100:E9B6CA&height=85&section=footer"/>
 
 </div>
