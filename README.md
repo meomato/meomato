@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E9B6CA,100:B3ABB5&height=85&section=header"/>
-
 <strong>Polina Doronicheva</strong>
 <br>
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=2600&pause=1100&color=BE7694&center=true&vCenter=true&width=420&height=30&lines=language+models+%26+agents;speech+%26+multimodal+learning;reinforcement+learning;curious+about+intelligence+%E2%99%A1"/>
@@ -124,7 +122,5 @@ Linux, Git, Hydra, Slurm, Jupyter
 <img width="420" src="https://streak-stats.demolab.com?user=meomato&hide_border=true&background=00000000&ring=D08CA7&fire=D08CA7&currStreakLabel=C27E99&sideLabels=888890&sideNums=888890&currStreakNum=888890&dates=909098&stroke=BBB4BC"/>
 
 <br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B3ABB5,100:E9B6CA&height=85&section=footer"/>
 
 </div>
